@@ -1,3 +1,4 @@
+package old;
 
 public interface IDictionary {
 	void LoadDict(String filename) throws CustomException;

@@ -1,3 +1,4 @@
+package old;
 
 public enum CustomExceptions {
 	//Exceptions with codes and messages

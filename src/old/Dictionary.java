@@ -1,3 +1,5 @@
+package old;
+
 import java.util.HashMap;
 
 public class Dictionary implements IDictionary{
