@@ -1,8 +1,8 @@
-package refactored.dictionary;
+package org.kluthealmighty.dictionary.core;
 
-import refactored.FileManager;
-import refactored.model.Language;
-import refactored.model.OperationResult;
+import org.kluthealmighty.dictionary.util.FileManager;
+import org.kluthealmighty.dictionary.model.Language;
+import org.kluthealmighty.dictionary.model.OperationResult;
 
 import java.io.IOException;
 import java.util.Map;

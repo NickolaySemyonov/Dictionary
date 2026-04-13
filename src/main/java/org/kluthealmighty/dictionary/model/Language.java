@@ -1,4 +1,4 @@
-package refactored.model;
+package org.kluthealmighty.dictionary.model;
 
 public enum Language {
     ENGLISH("English", "^[a-zA-Z]+$"),

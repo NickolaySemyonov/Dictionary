@@ -1,4 +1,4 @@
-package refactored;
+package org.kluthealmighty.dictionary.util;
 
 public class ConsoleUI {
 

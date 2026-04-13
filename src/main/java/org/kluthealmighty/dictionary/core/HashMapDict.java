@@ -1,7 +1,7 @@
-package refactored.dictionary;
+package org.kluthealmighty.dictionary.core;
 
-import refactored.model.Language;
-import refactored.model.OperationResult;
+import org.kluthealmighty.dictionary.model.Language;
+import org.kluthealmighty.dictionary.model.OperationResult;
 
 import java.util.*;
 

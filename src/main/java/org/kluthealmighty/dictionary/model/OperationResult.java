@@ -1,4 +1,4 @@
-package refactored.model;
+package org.kluthealmighty.dictionary.model;
 
 public class OperationResult<T> {
     private final boolean isSuccess;

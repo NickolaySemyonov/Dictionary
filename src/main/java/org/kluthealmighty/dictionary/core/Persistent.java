@@ -1,6 +1,6 @@
-package refactored.dictionary;
+package org.kluthealmighty.dictionary.core;
 
-import refactored.model.OperationResult;
+import org.kluthealmighty.dictionary.model.OperationResult;
 
 public interface Persistent {
     OperationResult<Void> saveToFile(String fileName);

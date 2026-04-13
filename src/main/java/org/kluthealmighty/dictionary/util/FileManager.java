@@ -1,4 +1,4 @@
-package refactored;
+package org.kluthealmighty.dictionary.util;
 
 import java.io.*;
 import java.nio.file.Files;

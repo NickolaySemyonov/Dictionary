@@ -1,12 +1,14 @@
-package refactored;
+package org.kluthealmighty.dictionary.service;
 
-import refactored.model.OperationResult;
+import org.kluthealmighty.dictionary.model.OperationResult;
+import org.springframework.stereotype.Component;
 
 import java.util.*;
 
 
-import static refactored.ConsoleUI.*;
+import static org.kluthealmighty.dictionary.util.ConsoleUI.*;
 
+@Component
 public class ConsoleDictionary {
 
     private final DictionaryManager dictionaryManager;
