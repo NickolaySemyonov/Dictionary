@@ -11,5 +11,5 @@ public interface DictionaryItemRepository extends JpaRepository<DictionaryItem, 
     List<DictionaryItem> findByWord(String word);
     List<DictionaryItem> findByWordAndDictionaryId(String word, Integer dictId);
     List<DictionaryItem> findByWordOrTranslation(String word, String translation);
-    List<DictionaryItem> findByWordOrTranslationAndDictionaryId(String word,String translation, Integer dictId);
+    List<DictionaryItem> findByTranslationAndDictionaryId(String translation, Integer dictId);
 }

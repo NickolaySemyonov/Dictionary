@@ -9,6 +9,7 @@ import org.kluthealmighty.dictionary.repository.DictionaryItemRepository;
 import org.kluthealmighty.dictionary.repository.DictionaryRepository;
 import org.springframework.stereotype.Service;
 
+import java.util.ArrayList;
 import java.util.List;
 
 import static org.kluthealmighty.dictionary.mappers.ItemMapper.toItemResponse;
@@ -74,11 +75,16 @@ public class ItemService {
     public List<ItemResponse> searchItems(String word, Boolean searchInTranslations, Integer dictId) {
         List<DictionaryItem> items;
 
-        if (dictId != null) {
-            items = searchInTranslations
-                    ? itemRepository.findByWordOrTranslationAndDictionaryId(word, word, dictId)
-                    : itemRepository.findByWordAndDictionaryId(word, dictId);
-        } else {
+        if (dictId != null) { //search in one dictionary
+            if (searchInTranslations) {
+                items = new ArrayList<>();
+                items.addAll(itemRepository.findByWordAndDictionaryId(word, dictId));
+                items.addAll(itemRepository.findByTranslationAndDictionaryId(word, dictId));
+            } else {
+                items = itemRepository.findByWordAndDictionaryId(word, dictId);
+            }
+
+        } else { //search in all dictionaries
             items = searchInTranslations
                     ? itemRepository.findByWordOrTranslation(word, word)
                     : itemRepository.findByWord(word);
