@@ -5,7 +5,6 @@ import org.kluthealmighty.dictionary.dto.ItemResponse;
 import org.kluthealmighty.dictionary.dto.UpdateItemRequest;
 import org.kluthealmighty.dictionary.entity.Dictionary;
 import org.kluthealmighty.dictionary.entity.DictionaryItem;
-import org.kluthealmighty.dictionary.mappers.ItemMapper;
 import org.kluthealmighty.dictionary.repository.DictionaryItemRepository;
 import org.kluthealmighty.dictionary.repository.DictionaryRepository;
 import org.springframework.stereotype.Service;

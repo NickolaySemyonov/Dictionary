@@ -2,10 +2,7 @@ package org.kluthealmighty.dictionary.mappers;
 
 import org.kluthealmighty.dictionary.dto.DictionaryInfoResponse;
 import org.kluthealmighty.dictionary.dto.DictionaryResponse;
-import org.kluthealmighty.dictionary.dto.ItemResponse;
 import org.kluthealmighty.dictionary.entity.Dictionary;
-
-import static org.kluthealmighty.dictionary.mappers.ItemMapper.toItemResponse;
 
 public class DictionaryMapper {
     public static DictionaryInfoResponse toDictionaryInfoResponse(Dictionary dictionary) {
